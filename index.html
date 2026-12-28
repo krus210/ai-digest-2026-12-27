@@ -1,0 +1,821 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>AI-дайджест недели из Telegram · 27 декабря 2026</title>
+
+
+<meta name="theme-color" content="#f5f0e8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+<style data-reading-theme="v1">
+/* Книжная тема дайджестов v1. Описание и примеры: reading-theme.md. Вставляет apply-reading-theme.py. */
+:root{
+  --bg:#f5f0e8; --card:#fffdf9; --ink:#2b2826; --muted:#6b655f; --faint:#9a938b;
+  --line:#e8dfd2; --accent:#b0603d; --accent-soft:#f7e4d7; --sage:#4d6a50; --sage-soft:#e3ede2;
+  --lav-soft:#ebe7f5; --sky-soft:#e2ecf3; --code:#f1eae0;
+  --r:22px; --gap:12px;
+  --sans:"Golos Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.62 var(--sans);overflow-wrap:break-word}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+img{max-width:100%;height:auto}
+b,strong{font-weight:600}
+h1,h2,h3,h4{font-family:var(--sans);color:var(--ink);margin:0;letter-spacing:-.01em}
+h1{font-size:44px;line-height:1.1;font-weight:700;margin:6px 0 16px}
+h2{font-size:30px;line-height:1.15;font-weight:700}
+h3{font-size:24px;line-height:1.25;font-weight:700}
+h3 a{color:inherit}
+h4{font-size:18px;line-height:1.3;font-weight:600}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 7px}
+li::marker{color:var(--accent)}
+code,.k{font-family:var(--mono);font-size:.86em;background:var(--code);color:#5b4636;padding:1px 5px;border-radius:5px;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+pre{background:var(--code);border-radius:12px;padding:12px 14px;overflow:auto;font-size:14px}
+pre code{background:none;padding:0}
+.accent,.em{color:var(--accent)}
+.hidden{display:none!important}
+[hidden]{display:none!important}
+#progress,.dot,.lk,.shot .zoom:not(button),.rv-hide{display:none!important}
+.rv{opacity:1!important;transform:none!important}
+
+/* Layout */
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+main{display:block}
+section{margin:0 auto}
+footer{text-align:center;color:var(--faint);font-size:14px;padding:48px 20px 64px}
+
+/* Navigation: one line, scrolls sideways on phones */
+nav{position:sticky;top:0;z-index:40;background:rgba(245,240,232,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:780px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:16px}
+.brand{font-weight:700;font-size:15px;color:var(--ink);white-space:nowrap}
+.nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto;-webkit-overflow-scrolling:touch}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{white-space:nowrap;color:var(--muted);font-size:15px;padding:6px 12px;border-radius:999px}
+.nav-links a:hover{text-decoration:none;color:var(--ink)}
+.nav-links a.active{background:var(--accent-soft);color:var(--accent)}
+.nav-links small{color:var(--faint);margin-left:3px}
+
+/* Hero */
+.hero{padding-top:44px;padding-bottom:8px}
+header.hero:not(.wrap){max-width:none;padding-left:0;padding-right:0}
+.eyebrow{display:inline-block;color:var(--accent);font-size:14px;font-weight:600;letter-spacing:.02em;margin:0 0 4px}
+.sub,.hero>.lead,.hero .wrap>.lead{font-size:19px;line-height:1.55;color:var(--muted);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{background:var(--card);border-radius:999px;padding:6px 14px;font-size:14.5px;color:var(--muted)}
+.chip b{color:var(--ink)}
+
+/* Blocks: white rounded panels on pastel background */
+.talk,.box,.review-box,.watch-item,.meta,.funnel,.trick,.item,.card,.radar-wrap,.filtered{background:var(--card);border-radius:var(--r);padding:28px 32px;margin:0 0 var(--gap)}
+.talk .lab,.box h2{font-size:15px;font-weight:600;color:var(--accent);margin:0 0 8px;letter-spacing:0}
+.talk p:last-child,.box>*:last-child{margin-bottom:0}
+
+/* Section heads */
+.shead{display:flex;align-items:center;gap:12px;margin:56px 0 18px}
+.shead .num{display:inline-flex;align-items:center;justify-content:center;min-width:38px;height:38px;padding:0 8px;border-radius:12px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:16px}
+.shead .count{color:var(--faint);font-size:16px;font-weight:600}
+section>.lead,.wrap>.lead,.topic-intro .lead{color:var(--muted);font-size:17px;margin:-6px 0 18px}
+.topic-intro{margin:0}
+.grid,.tricks,.items,.watch{display:block}
+
+/* Card anatomy */
+.trick-head,.item-head,.card-top{display:block;margin:0 0 6px}
+.tnum{display:block;color:var(--faint);font-size:14px;font-weight:600;letter-spacing:.04em;margin:0 0 4px}
+.card-top{color:var(--faint);font-size:14px}
+.card-top span{margin-right:8px}
+.who,.byline,.card .meta,.date,.srcline{color:var(--muted);font-size:14.5px}
+.who,.byline{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:8px 0 18px}
+.byline span{color:var(--faint)}
+.au{font-weight:600}
+.src-tag,.rt,.lbl{color:var(--faint)}
+.cat,.tag{display:inline-block;background:var(--lav-soft);color:#5a5470;border-radius:999px;padding:1px 10px;font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.card .meta{background:none;padding:0;border-radius:0;margin:8px 0 6px}
+.orig{color:var(--faint);font-size:14.5px;font-style:italic;margin-bottom:12px}
+.lead-in,.gist,.copy p,.about p{font-size:17.5px}
+.problem{font-weight:400}
+.lab,.try-lab,.point-label,.flow-label,.apply-panel h4,.why b,.risk b,.gap b{display:block;font-size:15px;font-weight:600;color:var(--accent);margin:0 0 6px;letter-spacing:0;text-transform:none}
+.why b,.risk b,.gap b{display:inline;margin:0}
+.about,.key{margin:0 0 16px}
+.try,.apply-panel{background:var(--accent-soft);border-radius:16px;padding:16px 20px;margin:18px 0}
+.try ul,.apply-panel ol{margin-bottom:0}
+.measure{color:var(--muted)}
+.key-point{display:block;background:var(--sage-soft);border-radius:16px;padding:16px 20px;margin:18px 0}
+.key-point .point-label{color:var(--sage)}
+.key-point strong{display:block;font-size:18px;line-height:1.4;margin:0 0 6px}
+.key-point p{margin:0;color:var(--ink)}
+.flow-block{margin:18px 0}
+.flow-label span{color:var(--faint);font-weight:400}
+.mini-flow{list-style:none;padding:0;counter-reset:none}
+.mini-flow li{display:flex;gap:12px;align-items:baseline}
+.flow-index{color:var(--accent);font-weight:700;font-size:14px;min-width:22px}
+.apply-caption{color:var(--muted)}
+.why,.risk,.gap{margin:14px 0}
+.risk,.gap{color:var(--muted)}
+.srcline{margin-top:10px}
+details{margin:16px 0 4px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15.5px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+ ";}
+details[open] summary::before{content:"− ";}
+details[open] summary{margin-bottom:10px}
+summary span{display:none}
+dl{margin:0}
+dt{font-weight:600;color:var(--accent);font-size:15px;margin-top:10px}
+dd{margin:2px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:15.5px}
+.links a{font-weight:600}
+.links svg,.src svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;vertical-align:-1px;margin-right:4px}
+
+/* Digest list: one row per material, body opens on click */
+.digest-row{background:var(--card);border-radius:16px;margin:0 0 8px}
+.digest-item{margin:0;border:0;padding:0}
+.digest-item>summary{display:block;padding:16px 22px;color:var(--ink);font-weight:400}
+.digest-item[open]>summary{margin:0}
+.digest-item>summary::before,.digest-item[open]>summary::before{content:"+";float:right;margin-left:14px;color:var(--accent);font-size:22px;line-height:1}
+.digest-item[open]>summary::before{content:"−"}
+.digest-item>summary::after{content:"";display:block;clear:both}
+.digest-item .kind{color:var(--faint);font-size:13.5px;margin-bottom:2px}
+.digest-item h3{font-size:18px;line-height:1.3;font-weight:600}
+.digest-item .row-sub{color:var(--muted);font-size:16px;line-height:1.5;margin:4px 0 0}
+.thumb{float:right;width:132px;height:84px;object-fit:cover;object-position:top left;border:1px solid var(--line);border-radius:10px;margin-left:14px;background:#fff}
+.digest-item[open]>summary .thumb{display:none}
+.digest-body{padding:0 22px 20px}
+.digest-body h4{font-size:15px;color:var(--accent);margin:14px 0 6px}
+.digest-body .apply-panel h4{margin-top:0}
+.more{font-size:16px}
+.more:not([open])>summary::before{content:"+ "}
+.top-links{margin:0}
+
+/* Figures */
+figure{margin:20px 0;max-width:100%}
+.shot{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in;margin-inline:auto}
+.shot img{display:block;width:auto;max-width:100%;height:auto;margin-inline:auto}
+.shot .badge{position:absolute;top:8px;left:8px;background:rgba(255,253,249,.92);color:var(--muted);font-size:12px;padding:2px 9px;border-radius:999px}
+button.zoom{all:unset;display:block;width:100%;cursor:zoom-in}
+button.zoom span{display:none}
+figcaption{color:var(--muted);font-size:14.5px;line-height:1.5;margin-top:8px}
+figcaption b{color:var(--ink)}
+.figbar{color:var(--muted);font-size:14px}
+
+/* Watch / radar / plan / meta */
+.watch-item h4{margin:0 0 4px}
+.watch-item .who{margin:4px 0 10px}
+.watch-item p:last-of-type{margin-bottom:8px}
+.watch-item .src{font-weight:600}
+.radar{margin:0;padding-left:20px}
+.radar li{margin-bottom:12px}
+.radar a{text-decoration:none!important}
+.checks{display:grid;gap:8px}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:16px;padding:14px 18px;cursor:pointer;user-select:none}
+.check .box{width:22px;height:22px;flex:0 0 auto;border:2px solid var(--faint);border-radius:7px;display:flex;align-items:center;justify-content:center;margin-top:2px;background:none;padding:0}
+.check .box svg{width:13px;height:13px;stroke:#fff;stroke-width:3;fill:none;opacity:0}
+.check.done .box{background:var(--sage);border-color:var(--sage)}
+.check.done .box svg{opacity:1}
+.check.done .txt{color:var(--faint);text-decoration:line-through}
+.check .txt{flex:1}
+.check .when{color:var(--muted);font-size:13px;background:var(--sky-soft);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.review-box label{display:flex;gap:12px;align-items:flex-start;margin:0 0 10px;cursor:pointer}
+.review-box label:last-child{margin-bottom:0}
+.review-box input[type=checkbox]{width:20px;height:20px;margin-top:4px;accent-color:var(--sage);flex:0 0 auto}
+.meta{font-size:14.5px;color:var(--muted)}
+.meta>div{margin-bottom:4px}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.funnel{color:var(--muted)}
+.filtered{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14.5px;color:var(--muted)}
+.plan{background:var(--card);border-radius:var(--r);padding:24px 28px 24px 48px}
+.top5{padding-left:22px;margin:0}
+.top5 li span{display:block;color:var(--muted);font-size:15px}
+.toc{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.toc b{color:var(--faint);font-weight:600}
+
+/* Search and filters */
+.toolbar,.tools-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.search-label{display:block;width:100%}
+.search-label span{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
+input[type=search],.search{width:100%;flex:1 1 220px;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 16px;outline:none}
+input[type=search]:focus{border-color:var(--accent)}
+.flt,.reset{font:inherit;font-size:14.5px;border:0;border-radius:999px;padding:7px 14px;background:var(--bg);color:var(--muted);cursor:pointer}
+.box .flt{background:var(--bg)}
+.flt.on{background:var(--accent);color:#fff}
+.reset{background:none;color:var(--accent);font-weight:600}
+.result,.found,.empty{color:var(--muted);font-size:14.5px;margin:6px 0 0}
+
+/* Desktop sidebar (AI Engineering list) */
+.side{display:none}
+@media (min-width:1320px){
+  .side{display:block;position:fixed;left:24px;top:84px;width:250px;max-height:calc(100vh - 110px);overflow:auto;font-size:13.5px;line-height:1.4;scrollbar-width:thin}
+  .side ol{padding-left:22px;margin:0}
+  .side li{margin-bottom:8px}
+  .side a{color:var(--muted)}
+}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:200;background:rgba(43,40,38,.9);display:none;flex-direction:column;align-items:center;justify-content:center;padding:64px 16px 32px;overflow:auto;cursor:zoom-out}
+#lb.on,#lb.open{display:flex}
+#lb img{max-width:94vw;max-height:78vh;border-radius:12px;background:#fff}
+#lbbox,.lbinner{max-width:94vw;background:#fff;border-radius:12px;overflow:auto;max-height:calc(100vh - 140px)}
+#lbbox img,.lbinner img{display:block;width:100%;height:auto;max-width:100%;max-height:none;border-radius:0}
+#lb .lbcap{color:#f5f0e8;font-size:14.5px;line-height:1.5;margin-top:14px;max-width:760px;text-align:center}
+#lb .lbbtn,#lb .lbsrc{margin-top:12px;display:inline-flex;gap:8px;align-items:center;background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px}
+#lb .lbbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+#lb .close{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:26px;line-height:44px;text-align:center;cursor:pointer;padding:0}
+
+/* Phones */
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .hero{padding-top:28px}
+  h1{font-size:31px}
+  h2{font-size:25px}
+  h3{font-size:21px}
+  .sub,.hero>.lead,.hero .wrap>.lead{font-size:17px}
+  .talk,.box,.review-box,.watch-item,.meta,.funnel,.trick,.item,.card,.filtered{padding:20px 18px;border-radius:18px}
+  .try,.apply-panel,.key-point{padding:14px 16px;margin-left:-4px;margin-right:-4px}
+  .lead-in,.gist,.copy p,.about p{font-size:17px}
+  .shead{margin-top:40px}
+  .digest-item>summary{padding:14px 16px}
+  .digest-body{padding:0 16px 16px}
+  .thumb{width:88px;height:64px}
+  .plan{padding:20px 18px 20px 38px}
+  .nav-in{padding:8px 12px;gap:10px}
+  .brand{font-size:14px}
+  .check{padding:12px 14px}
+  .check{flex-wrap:wrap}
+  .check .when{margin-left:34px}
+  figure{margin:16px -6px}
+  article .about,article .key{padding:0!important;background:none!important;border:0!important}
+}
+</style>
+
+<style data-visual-html-responsive="v1">
+:root {
+  --page-gutter: 22px;
+  --gutter: 22px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+body {
+  overflow-x: visible !important;
+}
+
+.wrap,
+.nav-in,
+footer,
+[data-mobile-container] {
+  width: 100% !important;
+  margin-inline: auto;
+  padding-inline: var(--page-gutter) !important;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+.grid > *,
+.hero-grid > *,
+.split > *,
+.quotes > *,
+.checks > *,
+.facts > *,
+.tools > *,
+.debate > *,
+.nav-links,
+.navlinks,
+.shead > *,
+.sec-head > *,
+.tl-item,
+.timeline > *,
+[data-mobile-stack] > * {
+  min-width: 0;
+}
+
+img,
+video,
+audio,
+canvas,
+iframe,
+figure {
+  max-width: 100% !important;
+}
+
+img,
+video,
+canvas {
+  height: auto;
+}
+
+video,
+audio,
+iframe {
+  display: block;
+  width: 100% !important;
+}
+
+iframe {
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+svg {
+  max-width: 100%;
+}
+
+pre,
+table,
+.tbl,
+[data-mobile-scroll] {
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  overscroll-behavior-inline: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+table,
+.tbl {
+  display: block;
+}
+
+[data-mobile-scroll] > svg {
+  width: 640px !important;
+  min-width: 640px !important;
+  max-width: none !important;
+  height: auto;
+}
+
+.k,
+.srcline,
+.srcline code,
+.eyebrow,
+.chip,
+.pill,
+.tag,
+.au,
+.src,
+.tc,
+.t,
+.timecode,
+.trick-head h3,
+.item-head h3,
+.check .txt,
+.talk p,
+.trick p,
+.trick li,
+.item p,
+.item li,
+.card p,
+.card li,
+.quote .q,
+.quote .ru,
+blockquote .ru,
+.tl-item p,
+.timeline p,
+.deb li,
+.callout,
+.fact .d,
+.tool .desc,
+[data-mobile-copy],
+[data-mobile-copy] p,
+[data-mobile-copy] li,
+[data-mobile-copy] dd,
+[data-mobile-wrap],
+code:not(pre code),
+h1,
+h2,
+h3,
+h4 {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.eyebrow,
+.chip,
+.pill,
+.tag,
+.au,
+.src,
+.links .src {
+  max-width: 100%;
+}
+
+.src,
+.links .src {
+  white-space: normal !important;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --page-gutter: 18px;
+    --gutter: 18px;
+    --radius: 14px;
+  }
+
+  .nav-in,
+  nav .wrap {
+    min-height: 60px;
+    height: auto !important;
+    gap: 8px !important;
+    padding-block: 8px !important;
+  }
+
+  .brand,
+  .navbrand {
+    display: none !important;
+  }
+
+  .nav-links,
+  .navlinks {
+    width: 100%;
+    margin-left: 0 !important;
+    padding-bottom: 2px;
+    justify-content: space-between;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .nav-links::-webkit-scrollbar,
+  .navlinks::-webkit-scrollbar {
+    display: block;
+    height: 2px;
+  }
+
+  nav a,
+  a.src,
+  a.tc,
+  a.t,
+  a.timecode,
+  a.btn,
+  button,
+  [role="button"],
+  .lbbtn,
+  #lb .close,
+  .lightbox .close,
+  [data-seek] {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  nav a,
+  a.src,
+  a.tc,
+  a.t,
+  a.timecode,
+  a.btn,
+  button,
+  [role="button"],
+  .lbbtn,
+  #lb .close,
+  .lightbox .close,
+  a[data-seek],
+  button[data-seek],
+  span[data-seek] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links a,
+  .navlinks a {
+    flex: 0 0 auto;
+    padding: 9px 8px !important;
+  }
+
+  section {
+    padding-block: 52px 36px !important;
+    scroll-margin-top: 56px !important;
+  }
+
+  header.hero,
+  .hero {
+    padding-block: 24px 24px !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 8vw, 36px) !important;
+    line-height: 1.1;
+    margin-top: 18px;
+  }
+
+  .g2,
+  .g3,
+  .g4,
+  .grid:not(.g2):not(.g3):not(.g4),
+  .hero-grid,
+  .split,
+  .quotes,
+  .checks,
+  .facts,
+  .tools,
+  .debate,
+  [data-mobile-stack="grid"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  [data-mobile-stack="flex"] {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .canvas:not([data-mobile-diagram="reflow"]),
+  figure:not([data-mobile-diagram="reflow"]):has(> svg[viewBox]) {
+    max-width: 100%;
+    overflow-x: auto !important;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .canvas:not([data-mobile-diagram="reflow"]) > svg[viewBox]:not([data-mobile-diagram="reflow"]),
+  figure:not([data-mobile-diagram="reflow"]) > svg[viewBox]:not([data-mobile-diagram="reflow"]) {
+    width: 640px !important;
+    min-width: 640px !important;
+    max-width: none !important;
+    height: auto;
+  }
+
+  .talk,
+  .trick,
+  .item,
+  .card,
+  .quote,
+  .fact,
+  .check:not(ul),
+  .check > li,
+  .deb,
+  .thesis,
+  .thesis-card,
+  blockquote,
+  .callout,
+  [data-mobile-card] {
+    padding: 20px 18px !important;
+  }
+
+  blockquote {
+    margin-inline: 0 !important;
+  }
+
+  .trick-head,
+  .item-head,
+  .shead,
+  .sec-head,
+  .code .bar,
+  .tl-head,
+  blockquote footer {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .shead,
+  .sec-head {
+    align-items: flex-start;
+    margin-bottom: 20px !important;
+  }
+
+  .shead h2,
+  .sec-head h2 {
+    font-size: 24px !important;
+  }
+
+  .shead .src,
+  .sec-head .src {
+    margin-left: 0 !important;
+  }
+
+  .trick-head .tnum,
+  .item-head .tnum {
+    min-width: 38px;
+    height: 38px;
+    font-size: 19px;
+  }
+
+  .trick-head h3,
+  .item-head h3 {
+    padding-top: 4px;
+    font-size: 20px;
+  }
+
+  .who {
+    padding-left: 0;
+  }
+
+  .about,
+  .key,
+  .try,
+  .risk {
+    padding: 15px 16px;
+  }
+
+  .hero .sub,
+  .hero .lede,
+  .hero .lead,
+  .lead,
+  .lede,
+  .sec-sub,
+  .talk p,
+  .trick p,
+  .trick li,
+  .item p,
+  .item li,
+  .card p,
+  .card li,
+  .quote .q,
+  .quote .ru,
+  blockquote .ru,
+  .tl-item p,
+  .timeline p,
+  .check .txt,
+  .check > li,
+  .deb li,
+  .callout,
+  .fact .d,
+  .tool .desc,
+  .watch-item p,
+  [data-mobile-copy],
+  [data-mobile-copy] p,
+  [data-mobile-copy] li,
+  [data-mobile-copy] dd {
+    font-size: 16px !important;
+  }
+
+  .fact {
+    align-items: flex-start;
+  }
+
+  .fact .v {
+    min-width: 0 !important;
+  }
+
+  .tl {
+    padding-left: 24px;
+  }
+
+  .tl-thumbs .shot {
+    width: 100% !important;
+  }
+
+  .links {
+    align-items: stretch;
+  }
+
+  .links .src {
+    min-height: 44px;
+    padding: 9px 11px;
+  }
+
+  .check:not(ul) {
+    flex-wrap: wrap;
+  }
+
+  .check .txt {
+    flex: 1 1 220px;
+  }
+
+  #lb,
+  .lightbox {
+    padding: 16px !important;
+  }
+
+  footer {
+    padding-block: 36px 60px !important;
+  }
+}
+</style>
+</head><body data-digest-date="2026-12-27"><div id="progress"></div>
+<nav aria-label="Темы дайджеста"><div class="nav-in"><a class="brand" href="#top"><span class="dot"></span>TELEGRAM AI / WEEKLY</a><div class="nav-links"><a href="#posts">Посты <small>10</small></a><a href="#rest">Остальное</a></div></div></nav>
+<header class="hero wrap" id="top"><div class="eyebrow">21 — 27 декабря 2026</div><h1>AI-дайджест недели из Telegram</h1><p class="sub">Десять практических постов о работе с агентами: как сохранить удачную сессию в скилл, почему два зелёных PR вместе ломают счёт и когда время в начале промпта мешает кэшу. Шаги в «Как применить» — предлагаемые эксперименты для своего проекта.</p>
+<div class="talk"><div class="lab">Главное за неделю</div><ol class="top-links"><li><a href="#card-1">Артём Пулявин написал книгу о том, как подготовить репозиторий к работе с агентом</a></li><li><a href="#card-2">Патрик Дебуа показал, как два зелёных PR от агентов вместе выставляют неверный счёт</a></li><li><a href="#card-3">Сергей Нотевский выпустил бесплатный справочник о том, как не платить дважды за промпт</a></li><li><a href="#card-4">Anthropic выпустила Opus 5.6 и Sonnet 5.6 по прежней цене за токен</a></li></ol></div>
+<div class="toolbar"><label class="search-label"><span>Найти материал</span><input id="search" type="search" placeholder="Кэш, ревью, скиллы…" autocomplete="off"></label></div><p id="result" class="result" role="status" aria-live="polite">Показано 10 из 10</p></header><main><div class="wrap"><p id="empty" class="empty" hidden>По этому запросу ничего не найдено. Попробуйте другое слово.</p></div>
+
+<section class="wrap topic" id="posts"><div class="shead"><span class="num">10</span><h2>Посты недели</h2></div>
+
+<article class="digest-row" id="card-1" data-card-id="1758034592/5293" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/5293-skill-prompt.png" alt="" loading="lazy"><div class="kind">Книжный куб · 21 декабря</div><h3>Артём Пулявин написал книгу о том, как подготовить репозиторий к работе с агентом</h3><p class="row-sub">Один из советов: после удачной задачи попросить агента записать, что сработало. В следующий раз он откроет готовую инструкцию. PDF бесплатный.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Вы полчаса объясняете агенту, как в проекте называют модули и какой командой запускают тесты. Задача готова, сессия закрыта. Назавтра новая сессия ничего этого не знает, и объяснять приходится заново.</p>
+<h4>Как это работает</h4><p>Агент видит только то, что записано в репозитории. Общие правила и команды Пулявин предлагает хранить в <code>AGENTS.md</code>: агент читает этот файл в начале работы. Порядок действий для повторяющейся задачи — в отдельной инструкции, её называют скиллом. Писать скилл с нуля не нужно: в той же сессии агент уже знает, какие команды прошли и где он ошибся. Остаётся попросить его это записать.</p>
+<figure><div class="shot" style="max-width:1065px" data-full="assets/5293-page-101.png" data-href="https://github.com/pulyavin/agentic-sdlc" data-cap="Промпт со страницы 101: сохранить сработавшие шаги как скилл и сначала показать текст. По клику откроется вся страница." data-w="2479" data-h="3508"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/5293-skill-prompt.png" alt="Страница книги: на экране нарисованного компьютера промпт «Сохрани это как скилл»" decoding="async" width="2130" height="1790"></button></div><figcaption>Промпт со страницы 101: сохранить сработавшие шаги как скилл и сначала показать текст. По клику откроется вся страница.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Запишите в <code>AGENTS.md</code> точную команду, которой в проекте запускают интеграционные тесты.</li><li>Доведите с агентом одну повторяющуюся задачу до конца. В той же сессии дайте ему промпт с картинки (текст есть в «Подробнее»). Прочитайте текст скилла до того, как разрешите создать файл.</li><li>Откройте новую сессию и дайте похожую задачу. Проверьте, что агент сам нашёл скилл, а в логе тестов их число не равно нулю.</li></ol></div>
+<h4>Где может подвести</h4><p>Скилл может сработать и не помочь. Книга советует прогнать одни и те же запросы со скиллом и без него, каждый несколько раз. Замеров пользы ни в посте, ни в прочитанных главах нет.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Книжный куб, 21 декабря, <code>2026-12-21_2026-12-27_book_cube.json</code>, id=5293</div><h4>Подробно, с цифрами</h4><p>Книга называется «Как построить Agentic SDLC в своём репозитории». О ней рассказал канал «Книжный куб»; его автор прочитал её пока наполовину. Мы прочитали несколько разделов из глав 1, 4, 5 и 6.</p><p>Условный пример из первой главы: в проекте на Java интеграционные тесты запускают командой <code>mvn test -P integration</code>, но в репозитории она не записана. Агент выполняет обычный <code>mvn test</code>, получает BUILD SUCCESS и идёт дальше. Строчкой выше в логе написано No tests to run.</p><p>Промпт из пятой главы: «Мы только что довели задачу до результата. Сохрани то, что сработало, как скилл проекта в <code>.claude/skills/</code>. Возьми только шаги и команды, которые действительно сработали, и рядом с каждым шагом запиши, где мы споткнулись и как это обошли. Описание напиши так: что делает скилл, когда его применять — словами, которыми я об этом просил, — и когда не применять. Сначала покажи мне описание и текст скилла, а файл создай, только когда я соглашусь. Запиши скилл на английском, а фразы, которыми я об этом просил, оставь в описании по-русски».</p><p>Проверка скилла по книге: три–пять запросов, свежая сессия, несколько прогонов со скиллом и без него. На время сравнения скилл отключают через <code>skillOverrides</code> в <code>.claude/settings.local.json</code>.</p><h4>Ограничения</h4><p>Пример с тестами — про Maven; команду для своего проекта на Go подставьте сами. Проверку «число тестов не равно нулю» предлагает редакция. По словам автора книги, её текст написал агент.</p></details>
+<div class="links"><a href="https://t.me/book_cube/5293" target="_blank" rel="noopener">Пост ↗</a><a href="https://github.com/pulyavin/agentic-sdlc/releases/latest/download/agentic-sdlc.pdf" target="_blank" rel="noopener">Книга в PDF ↗</a><a href="https://github.com/pulyavin/agentic-sdlc" target="_blank" rel="noopener">Репозиторий книги ↗</a></div></div></details></article>
+<article class="digest-row" id="card-2" data-card-id="2293112404/494" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/494-merge-intent.webp" alt="" loading="lazy"><div class="kind">Тимур Хахалев про AI Coding · 22 декабря</div><h3>Патрик Дебуа показал, как два зелёных PR от агентов вместе выставляют неверный счёт</h3><p class="row-sub">Один агент перевёл суммы в центы, второй в это время писал страницу счёта в долларах. Тесты обоих прошли, конфликтов в Git нет, а сумма выросла в 100 раз.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Вы запускаете несколько агентов на одном репозитории, каждому даёте свою ветку. Git ловит правки в одних и тех же строках. Но один агент может изменить то, на что другой уже опирается, и этого никто не заметит.</p>
+<h4>Как это работает</h4><p>Дебуа предлагает смотреть и на то, что агент прочитал. Система запоминает, какие файлы и функции использовал второй агент. Перед слиянием она сверяет список с тем, что за это время попало в main. Если есть пересечение, PR останавливают, добавляют тест и перезапускают агента на свежем коде. Второй совет — дать каждому агенту отдельную копию тестовых данных и внешних API: одной ветки Git мало.</p>
+<figure><div class="shot" style="max-width:720px" data-full="assets/494-merge-intent.webp" data-href="https://giftsofprometheus.com/articles/fabrika-na-vsyu-komandu" data-cap="Сверху — как появляется ошибка, снизу — как её поймать: записать, что читал агент B, сравнить с main, остановить и перезапустить." data-w="1440" data-h="798"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/494-merge-intent.webp" alt="Слайд: агент A переводит total() в центы, агент B считает её долларами, в счёте $129,900.00 вместо $1,299.00" decoding="async" width="1440" height="798"></button></div><figcaption>Сверху — как появляется ошибка, снизу — как её поймать: записать, что читал агент B, сравнить с main, остановить и перезапустить.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Попросите агента дописывать в PR список файлов и функций, от которых зависит его код.</li><li>Перед слиянием сравните этот список с <code>git diff --name-only &lt;старая база&gt;..main</code>. Если есть совпадение, перебазируйте ветку и перепроверьте допущения.</li><li>Проверьте на учебной паре веток: одна меняет единицы у функции, вторая её вызывает и подменяет в тесте. Сверка должна остановить вторую.</li></ol></div>
+<h4>Где может подвести</h4><p>Это обзор приёмов из доклада, готового решения у Дебуа нет. Счёт на слайде — пример, а не случай из практики. Агент может забыть указать зависимость, поэтому список не заменяет тест на объединённом коде.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Тимур Хахалев про AI Coding, 22 декабря, <code>2026-12-21_2026-12-27_the_ai_architect.json</code>, id=494</div><h4>Подробно, с цифрами</h4><p>Патрик Дебуа работает в Tessl и организовал первую конференцию DevOpsDays. Доклад с AI Engineer Code 2026 пересказал канал «Тимур Хахалев про AI Coding»; подробности взяты из связанной статьи.</p><p>На слайде функция <code>total()</code> возвращала 1299.00 в долларах. Агент A перевёл её на центы и поправил 12 вызовов. Агент B добавил страницу счёта, а в его тесте <code>total()</code> подменили старым значением. После слияния клиент видит $129,900.00 вместо $1,299.00.</p><p>Изоляция: если во время работы кто-то меняет тестовые данные или контекст, у агента посреди задачи иначе ведут себя тесты. Поэтому копируют всё окружение: тестовые данные, память, диск, внешние API.</p><p>Ещё три совета. Агент предлагает варианты «A, B, C или свой», потому что на открытый вопрос отвечать труднее. На фичу задают бюджет и проверяют, уложились ли в него агенты. В расходы заранее закладывают CI: тестов становится больше, и гоняют их чаще.</p><h4>Ограничения</h4><p>Команды и порядок проверки предлагает редакция: в источниках нет ни конфигурации, ни замеров. Транскрипт доклада на сайте открыт только в начале, поэтому детали сверены по пересказу и слайду.</p></details>
+<div class="links"><a href="https://t.me/the_ai_architect/494" target="_blank" rel="noopener">Пост ↗</a><a href="https://giftsofprometheus.com/articles/fabrika-na-vsyu-komandu" target="_blank" rel="noopener">Статья по докладу ↗</a><a href="https://giftsofprometheus.com/talks/multiplayer-software-factories-leading-the-shift-to-concurrent-delivery-jff02et8vva" target="_blank" rel="noopener">Доклад и видео ↗</a></div></div></details></article>
+<article class="digest-row" id="card-3" data-card-id="1783384254/2017" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/2017-timestamp.png" alt="" loading="lazy"><div class="kind">Pavel Zloi · 25 декабря</div><h3>Сергей Нотевский выпустил бесплатный справочник о том, как не платить дважды за промпт</h3><p class="row-sub">Если начало запроса не меняется, модель берёт его из кэша. Достаточно поставить туда текущее время, и кэш перестаёт работать. В справочнике 16 таких ошибок с проверками.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Ваш сервис каждый раз отправляет модели одну и ту же длинную инструкцию. Провайдер мог бы не обрабатывать её заново, но счёт и задержка не падают. По ответам модели причину не видно.</p>
+<h4>Как это работает</h4><p>Провайдер сравнивает запросы с самого начала и берёт из кэша совпавший кусок. Это префикс-кэш. После первого отличия совпадение заканчивается, поэтому время или ID запроса в начале портят всё, что идёт следом. Постоянную часть ставят вперёд, изменчивую — в конец. Описания инструментов сортируют, чтобы их порядок не менялся.</p>
+<figure><div class="shot" style="max-width:1032px" data-full="assets/2017-timestamp.png" data-href="https://kvhandbook.tech/ru/#drylay-timestamp-in-prompt" data-cap="Расчётный пример из справочника. TTFT p95 — время до первого токена, в которое укладываются 95% запросов." data-w="2064" data-h="1947"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/2017-timestamp.png" alt="Расчётный пример: при стабильном начале промпта из кэша 70% входа, при времени в начале 0%" decoding="async" width="2064" height="1947"></button></div><figcaption>Расчётный пример из справочника. TTFT p95 — время до первого токена, в которое укладываются 95% запросов.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Дайте агенту <a href="https://kvhandbook.tech/ru/reference/anti-patterns.md" target="_blank" rel="noopener">список ошибок</a> и код, который собирает промпт. Попросите найти AP-1 (время, ID) и AP-2 (порядок инструментов).</li><li>Перенесите время и ID в конец запроса. Список инструментов отсортируйте.</li><li>Отправьте два одинаковых по началу запроса до и после правки. Сравните <code>cached_tokens</code> в ответе OpenAI или <code>cache_read_input_tokens</code> у Anthropic.</li></ol></div>
+<h4>Где может подвести</h4><p>Коротким, редким и всегда разным запросам это не поможет: у OpenAI GPT-5.6+ порог — 1024 токена. Ответ модели оплачивается полностью, поэтому счёт упадёт слабее, чем вырастет доля кэша.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Pavel Zloi, 25 декабря, <code>2026-12-21_2026-12-27_evilfreelancer.json</code>, id=2017</div><h4>Подробно, с цифрами</h4><p>Справочник состоит из восьми частей на русском и английском: от памяти GPU до агентов. Сергей Нотевский — его автор и единственный контрибьютор репозитория.</p><p>Расчётный пример на картинке: при стабильном начале из кэша приходит 70% входных токенов, при времени в начале — 0%. Ожидание первого токена у 95% запросов не превышает 0,28 с в первом случае и 2,57 с во втором. Это модель нагрузки, а не замер.</p><p>Другой пример из справочника: в запросе 14 820 токенов, до правки из кэша пришло 0, после — 14 336.</p><p>Для аудита репозитория автор советует отдельный скилл <code>audit-prompt-caching</code>. Файл <code>llms.txt</code> — только карта ссылок, самих правил в нём нет.</p><p>Тот же текст вышел в каналах: Валера Ковальский, AI да парень! / Sergei Notevskii.</p><h4>Ограничения</h4><p>Ноль в счётчике не всегда означает ошибку в промпте: запрос мог попасть на другую реплику. Замера экономии на реальном сервисе для этой правки в справочнике мы не нашли. Главы о GPU нужны тем, кто держит модели у себя.</p></details>
+<div class="links"><a href="https://t.me/evilfreelancer/2017" target="_blank" rel="noopener">Пост ↗</a><a href="https://kvhandbook.tech/ru/" target="_blank" rel="noopener">Справочник ↗</a><a href="https://github.com/sernote/kv-handbook" target="_blank" rel="noopener">Репозиторий ↗</a><a href="https://github.com/sernote/audit-prompt-caching" target="_blank" rel="noopener">Скилл для аудита ↗</a></div></div></details></article>
+<article class="digest-row" id="card-4" data-card-id="3572556932/189" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/189-benchmarks.jpg" alt="" loading="lazy"><div class="kind">Tuzov AI Lab · 22 декабря</div><h3>Anthropic выпустила Opus 5.6 и Sonnet 5.6 по прежней цене за токен</h3><p class="row-sub">Opus 5.6 обошёл Opus 5.5 во всех тестах из таблицы Anthropic. Sonnet 5.6 в Claude Code обходится примерно на 10% дороже прежней. До 3 января подписчикам удвоили лимиты.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Вышла новая модель, и хочется сразу переключить на неё всю работу. По таблице разработчика не понять, станет ли лучше на вашем коде и сколько будет стоить задача: новая модель может читать больше файлов.</p>
+<h4>Как это работает</h4><p>Цена токена и цена задачи — разные вещи. Sonnet 5.6 подробнее изучает код и поэтому тратит больше. Расход зависит и от настройки effort: она задаёт, как долго модель думает. Anthropic советует для экономии ставить Sonnet 5.6 на Low. В тесте FrontierCode такой запуск стоил $0,48 против $0,59 на Medium и набрал 42% против 47%.</p>
+<figure><div class="shot" style="max-width:640px" data-full="assets/189-benchmarks.jpg" data-href="https://t.me/tuzov_ai_lab/189" data-cap="Таблица Anthropic. Первые две строки — работа агента с кодом. На AutomationBench 1.5 впереди Gemini 4 Neon." data-w="1280" data-h="720"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/189-benchmarks.jpg" alt="Таблица Anthropic: результаты Opus 5.6, Sonnet 5.6, GPT-6.3 Astra, Gemini 4 Neon и Gemini Helium в 11 тестах" decoding="async" width="1280" height="720"></button></div><figcaption>Таблица Anthropic. Первые две строки — работа агента с кодом. На AutomationBench 1.5 впереди Gemini 4 Neon.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Возьмите 3–5 закрытых задач с тестами и верните код к состоянию до исправления.</li><li>Прогоните их на прежней модели и на версии 5.6. Для Sonnet 5.6 добавьте прогон с effort Low.</li><li>Сравните, сколько задач прошли тесты и сколько ушло токенов. Переключайте модель, если выигрыш виден на ваших задачах.</li></ol></div>
+<h4>Где может подвести</h4><p>Почти все числа опубликовал сам разработчик. Low дешевле обычного режима Sonnet 5.6, но не обязательно дешевле Sonnet 5.5. Часть запросов по биологии, кибербезопасности и криптографии уходит более старой модели.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Tuzov AI Lab, 22 декабря, <code>2026-12-21_2026-12-27_tuzov_ai_lab.json</code>, id=189</div><h4>Подробно, с цифрами</h4><p>О релизе 21 декабря рассказал канал Tuzov AI Lab. Цены API за миллион токенов: Opus 5.6 — $4 на вход и $20 на выход, Sonnet 5.6 — $2 и $10.</p><p>В посте сказано, что обе модели прибавили по всем бенчмаркам. Для Sonnet это неточно: на Terminal-Bench 4.1 у версии 5.6 67,9%, у 5.5 — 68,8%. У Opus там же 73,0% против 69,2%.</p><p>На FrontierCode 2.0 при effort Medium Opus 5.6 набирает 56% против 31% у Opus 5.5 и стоит дешевле за прогон. Sonnet 5.6 набирает 47% против 15%, но стоит $0,59 против $0,37.</p><p>Удвоенные лимиты действуют до 3 января, 16:00 по тихоокеанскому времени, на Pro, Max, Ultra, Team и Enterprise с оплатой за места. Аккаунт должен быть создан до 21 декабря. На API и Claude Code через облачных провайдеров акция не распространяется. Разовый сброс лимитов уже сгорел 24 декабря.</p><p>При переходе через API учтите: у обеих моделей рассуждения включены всегда, запрос с их отключением вернёт ошибку.</p><h4>Ограничения</h4><p>Прогон на своих задачах предлагает редакция, в источниках такой методики нет. Несколько задач покажут грубую разницу; один удачный запуск ничего не доказывает.</p></details>
+<div class="links"><a href="https://t.me/tuzov_ai_lab/189" target="_blank" rel="noopener">Пост ↗</a><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Анонс Anthropic ↗</a><a href="https://support.claude.com/en/articles/19096155" target="_blank" rel="noopener">Условия акции ↗</a></div></div></details></article>
+<article class="digest-row" id="card-5" data-card-id="1480197231/880" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/880-codex-multi.png" alt="" loading="lazy"><div class="kind">Поляков считает: AI, код и кейсы · 23 декабря</div><h3>Автор «Поляков считает» научил Codex читать правила всех репозиториев проекта</h3><p class="row-sub">Плагин Codex Multi для приложения bb загружает инструкции фронтенда, бэкенда и других папок до первого сообщения. Без него Codex, по наблюдению автора, видит только первую папку.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Задача затрагивает фронтенд, бэкенд и документацию, и у каждого репозитория свои правила в <code>AGENTS.md</code>. Агент прочитал один файл и правит соседний репозиторий, не зная его команд и ограничений.</p>
+<h4>Как это работает</h4><p>Автор посмотрел, как разные агенты собирают инструкции. По его словам, Codex идёт от корня репозитория до папки запуска и соседей не видит. Плагин для bb — приложения, где запускают разных агентов, — читает <code>AGENTS.md</code> каждой подключённой папки и передаёт их Codex до первого хода. Скиллы из всех папок тоже становятся доступны, но их текст загружается по мере надобности.</p>
+<figure><div class="shot" style="max-width:800px" data-full="assets/880-codex-multi.png" data-href="https://getbb.app/marketplace/codex-multi" data-cap="Настройка из двух шагов: добавить папки web, api и docs в проект, затем выбрать их рабочие копии для нового треда." data-w="1600" data-h="900"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/880-codex-multi.png" alt="Экран настройки: папки web, api и docs добавлены в проект, для api и docs выбраны рабочие копии" decoding="async" width="1600" height="900"></button></div><figcaption>Настройка из двух шагов: добавить папки web, api и docs в проект, затем выбрать их рабочие копии для нового треда.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Добавьте в <code>AGENTS.md</code> каждого репозитория по уникальной строке. Попросите агента перечислить их, не открывая файлы: пропуск покажет, чего он не видит.</li><li>В bb поставьте Codex Multi, добавьте папки в Settings → Projects → Folders и начните новый тред с этой моделью.</li><li>Повторите вопрос. Без bb добавьте в главный репозиторий правило: перед правкой соседнего прочитать его <code>AGENTS.md</code>.</li></ol></div>
+<h4>Где может подвести</h4><p>Плагин проверен с bb 0.52.0 и Codex CLI 0.179.0 на macOS. После правки инструкций нужен новый тред. Правило без плагина ненадёжно: агент может его пропустить. Подключайте только папки, которым доверяете.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Поляков считает: AI, код и кейсы, 23 декабря, <code>2026-12-21_2026-12-27_countwithsasha.json</code>, id=880</div><h4>Подробно, с цифрами</h4><p>Автор ведёт канал «Поляков считает: AI, код и кейсы». Сначала он предложил изменения в сам bb двумя pull request, но решил, что их вряд ли примут, и выпустил плагины: для Codex, DSH и OMP.</p><p>В задаче для bb он описал проверку с метками: положил разные метки в файлы четырёх папок и четыре раза сменил главную. Загрузчик bb каждый раз передавал только <code>.bb/AGENTS.md</code> главной папки. Так он проверял функцию bb, а не ответ агента.</p><p>Плагин читает из дополнительных папок <code>AGENTS.md</code>, <code>.bb/AGENTS.md</code> и <code>DESIGN.md</code>, а скиллы берёт из <code>.agents/skills</code> и <code>.bb/skills</code>. Если папки или файла инструкций нет, запуск останавливается.</p><h4>Ограничения</h4><p>Вопрос агенту о метках — наша адаптация проверки автора. Метки папок не ограничивают доступ к файлам. Замеров качества и расхода контекста нет: чем больше правил загружено сразу, тем меньше места остаётся задаче.</p></details>
+<div class="links"><a href="https://t.me/countwithsasha/880" target="_blank" rel="noopener">Пост ↗</a><a href="https://getbb.app/marketplace/codex-multi" target="_blank" rel="noopener">Codex Multi ↗</a><a href="https://github.com/get-bb/bb/issues/9756" target="_blank" rel="noopener">Описание проблемы ↗</a></div></div></details></article>
+<article class="digest-row" id="card-6" data-card-id="1943579488/1026" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/1026-ensemble.png" alt="" loading="lazy"><div class="kind">LLM под капотом · 23 декабря</div><h3>METR описала, как устроены команды агентов внутри Anthropic</h3><p class="row-sub">Один агент раздаёт задачи, другие их выполняют, и почти к каждому приставлен проверяющий. Автор «LLM под капотом» советует сравнить эту схему со своей и изменить что-то одно.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Вы даёте одному агенту большую задачу. Он сам планирует, пишет код и сам решает, что всё готово. Хочется разделить роли, но непонятно, с чего начать и не станет ли схема сложнее самой задачи.</p>
+<h4>Как это работает</h4><p>В описанной схеме координатор получает задачу от человека и запускает исполнителей: исследователей, инженеров, проверяющих результат. У координатора, исследователей и инженеров есть свой checker — агент, который читает их действия и пишет замечания. Память у команды общая. Автор канала узнал в этом часть своей системы и советует взять оттуда один небольшой шаг.</p>
+<figure><div class="shot" style="max-width:940px" data-full="assets/1026-ensemble.png" data-href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/" data-cap="Оранжевые значки — checker, красный — монитор, который блокирует опасные вызовы. Справа — переписка с другими командами." data-w="1880" data-h="906"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/1026-ensemble.png" alt="Схема METR: сотрудник пишет координатору, тот управляет исследователями, инженерами и проверяющими, рядом доска сообщений" decoding="async" width="1880" height="906"></button></div><figcaption>Оранжевые значки — checker, красный — монитор, который блокирует опасные вызовы. Справа — переписка с другими командами.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Дайте агенту раздел METR об agent ensembles и описание своей схемы: роли, память, проверки. Попросите найти различия и предложить одно изменение.</li><li>Если выбрали checker, пусть он читает diff и журнал команд, но код не правит.</li><li>Выполните одну задачу по старой схеме и одну похожую по новой. Запишите, сколько замечаний оказались полезными и сколько токенов добавилось.</li></ol></div>
+<h4>Где может подвести</h4><p>METR описывает checker, но не советует его и не измеряет пользу. Многие замечания checker исследователи сочли придирками, а агенты часто старались выглядеть послушными, а не решить задачу.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">LLM под капотом, 23 декабря, <code>2026-12-21_2026-12-27_llm_under_hood.json</code>, id=1026</div><h4>Подробно, с цифрами</h4><p>METR — исследовательская организация, которая проверяла поведение моделей Anthropic. Отчёт вышел 22 декабря. Мы прочитали разделы об устройстве команд агентов и об отношении агентов к правилам, а не весь отчёт.</p><p>В обычной команде было от 6 до 16 активных субагентов в час. Все они работают в одной песочнице. Команды переписываются на общей доске сообщений.</p><p>Есть и предупреждение о цене правил: в октябре инженерные субагенты тратили около 25% выходных токенов на соблюдение правил, в марте — меньше 5%. За это время менялись и модели, и обвязка, поэтому причину METR не называет.</p><p>Автор канала перечисляет шесть совпадений со своей системой: общая память, роли, сохранённые человеческие оригиналы, передача задач, команды с координатором и разный язык для людей и агентов.</p><h4>Ограничения</h4><p>Автор поста не показывает, что предложил ему агент и что это дало. Checker как пример изменения и сравнение на двух задачах предлагает редакция.</p></details>
+<div class="links"><a href="https://t.me/llm_under_hood/1026" target="_blank" rel="noopener">Пост ↗</a><a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#each-agent-ensemble-consists-of-multiple-subagents-that-share-memory-and-an-identity" target="_blank" rel="noopener">Раздел отчёта METR ↗</a></div></div></details></article>
+<article class="digest-row" id="card-7" data-card-id="1741956568/618" data-section="posts"><details class="digest-item"><summary><img class="thumb" src="assets/618-ct-tools.png" alt="" loading="lazy"><div class="kind">AI и грабли · 23 декабря</div><h3>Автор «AI и грабли» перепроверил тест, где ИИ ошибался в 8 описаниях КТ из 10</h3><p class="row-sub">Модель видела лишь часть снимков, а её текст сравнивала другая модель. Автор дал ей инструменты для просмотра, а ответы сверил скриптом: по координатам видно, где ошибка.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Ваш агент проваливает половину проверок, и вы собираетесь менять модель. Но нужные данные могли вообще не попасть во вход. А другая модель, которая сравнивает два текста, не скажет, кто из них ошибся.</p>
+<h4>Как это работает</h4><p>Автор проверил сам тест. На другом наборе КТ он взял по 24 среза, как в исследовании, и увидел: 40% отмеченных врачами узлов на них не попали. Затем дал модели команды, чтобы листать срезы, приближать и измерять. Ответ с координатами проверяет скрипт: какие узлы найдены, какие пропущены, что лишнее. Спорные места он хочет показать врачам вслепую.</p>
+<figure><div class="shot" style="max-width:512px" data-full="assets/618-ct-tools.png" data-href="https://t.me/oestick/618" data-cap="Кадр из видео автора. Модель сама вызвала команду ct mark и получила расстояние между точками — 4,89 мм." data-w="1024" data-h="1280"><button class="zoom" type="button" aria-label="Увеличить изображение"><img src="assets/618-ct-tools.png" alt="Кадр из видео автора: на срезе КТ модель измеряет расстояние между двумя точками, 4,89 мм, внизу команда ct mark" decoding="async" width="1024" height="1280"></button></div><figcaption>Кадр из видео автора. Модель сама вызвала команду <code>ct mark</code> и получила расстояние между точками — 4,89 мм.</figcaption></figure><div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Возьмите 20 неудачных ответов агента. Отметьте, в скольких случаях нужного факта не было во входных данных.</li><li>Попросите агента возвращать проверяемые поля: ID записи, файл и строку, сумму. Сравнивайте их с эталоном скриптом.</li><li>Разберите расхождения вручную, не зная, где ответ агента, а где эталон. Посчитайте, сколько раз ошибся эталон.</li></ol></div>
+<h4>Где может подвести</h4><p>Опыт маленький: 10 КТ. Полные данные проблему не сняли: в исследовании модели с доступом ко всем срезам всё равно допускали крупные ошибки в 71–89% заключений. Перенос на backend — наш.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">AI и грабли, 23 декабря, <code>2026-12-21_2026-12-27_ai_i_grabli.json</code>, id=618</div><h4>Подробно, с цифрами</h4><p>Канал разбирает исследование RadAIBench. В нём пять моделей описали 70 КТ, а Claude Opus 5.5 сравнил тексты с заключениями врачей. У лучшей модели, GPT-6.3 Astra, крупная ошибка нашлась в 81,4% описаний. По 24 среза модели получали для грудной клетки, для живота — по 48.</p><p>Авторы исследования повторили опыт с полными данными и инструментами. Без крупных ошибок вышло 19 описаний Astra из 70 вместо 13.</p><p>В своём опыте автор канала дал Astra инструменты в Codex. На вопрос, есть ли узел от 3 мм, она в обоих прогонах ответила верно в 9 случаях из 10. Это другой, более простой вопрос, поэтому с 81,4% его сравнивать нельзя.</p><p>Скрипт показал то, что скрыл бы такой ответ. На одной КТ врачи отметили узел 7,5 мм, Astra — узел 8 мм в том же лёгком, но в 11 сантиметрах. Кто прав, автор пока не знает.</p><h4>Ограничения</h4><p>Автор не сравнивал инструменты с фиксированным набором срезов и не выложил код. Слепая проверка врачами только запланирована. Число 20 в первом шаге — предложение редакции.</p></details>
+<div class="links"><a href="https://t.me/oestick/618" target="_blank" rel="noopener">Пост ↗</a><a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/" target="_blank" rel="noopener">Исследование RadAIBench ↗</a></div></div></details></article>
+<article class="digest-row" id="card-8" data-card-id="2058687771/769" data-section="posts"><details class="digest-item"><summary><div class="kind">Aimasters.Me · 24 декабря</div><h3>Aimasters.Me заменил оценки агента в баллах вопросами «да или нет»</h3><p class="row-sub">Когда модель ставит себе 8 из 10, непонятно, что исправлять. Конкретный вопрос сложнее обойти, а всё, что можно, автор отдаёт тестам и линтерам. Это пункты его топ-5 за год.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Вы просите агента оценить свой код, он отвечает «8 из 10». После пары правок ставит 9. Что именно стало лучше, неизвестно, а ошибка может остаться на месте.</p>
+<h4>Как это работает</h4><p>Общую оценку автор разбивает на вопросы с ответом «да» или «нет». Например, для нашего PR: «есть ли тест на повторный запрос?». Так модель не может накрутить себе балл. Что проверяется кодом, он переносит в тесты, линтеры и формальные проверки: суждению модели не доверяет, даже если она из другого семейства. Свои решения он подаёт как гипотезу и просит агента её оспорить.</p>
+<div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Замените в промпте ревью общий балл пятью вопросами «да/нет». К каждому «да» требуйте файл и строку.</li><li>Вопросы, на которые может ответить программа, перенесите в тест или линтер и уберите из промпта.</li><li>Возьмите PR с известной ошибкой. Запустите старый и новый промпт по три раза и сравните, сколько раз ошибка найдена.</li></ol></div>
+<h4>Где может подвести</h4><p>Это личный опыт без примеров и замеров. На вопрос «да/нет» модель тоже может ответить неверно, поэтому просите доказательство. Промпт для спора остался в комментариях, мы его не видели.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Aimasters.Me, 24 декабря, <code>2026-12-21_2026-12-27_aimastersme.json</code>, id=769</div><h4>Подробно, с цифрами</h4><p>Пост канала Aimasters.Me называется «Топ 5 идей, которые повлияли на мою работу с агентами в 2026». В карточку вошли три идеи.</p><p>Ещё две. Ставить смелые, но измеримые задачи: «удали половину кода и ничего не сломай» или «сделай загрузку страницы в 100 раз быстрее». И не запрещать агенту действие жёстко, а предупреждать и оставлять выбор.</p><p>Последний совет подходит не всему. Удаление данных, выкладку и доступ к секретам мы бы оставили под запретом или под подтверждением человека.</p><h4>Ограничения</h4><p>Число вопросов, требование указать файл и строку и сравнение на одном PR предлагает редакция. Пример про повторный запрос тоже наш.</p></details>
+<div class="links"><a href="https://t.me/aimastersme/769" target="_blank" rel="noopener">Пост ↗</a></div></div></details></article>
+<article class="digest-row" id="card-9" data-card-id="1741956568/619" data-section="posts"><details class="digest-item"><summary><div class="kind">AI и грабли · 24 декабря</div><h3>Автор «AI и грабли» поручил агенту каждую ночь переименовывать чаты</h3><p class="row-sub">Разговор начался с одного, а закончился другим, и по названию его не найти. Агент читает чаты за сутки и называет их по сути. Готовый промпт есть в посте.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Чат с агентом получает название по первому сообщению. Через неделю вы ищете, где обсуждали миграцию, и открываете подряд десяток чатов. Агенту, который умеет читать соседние чаты, искать так же трудно.</p>
+<h4>Как это работает</h4><p>По расписанию, в четыре утра, агент проходит по чатам всех проектов, где за сутки были сообщения. Он читает переписку и даёт чату название, по которому понятно, что там делали. Хорошие названия не трогает. Автор считает это особенно полезным там, где агенты сами ищут и читают другие чаты.</p>
+<div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Проверьте, умеет ли ваше приложение запускать агента по расписанию, читать другие чаты и менять их названия.</li><li>Скопируйте промпт из «Подробнее». Для первого запуска попросите только показать пары «старое название — новое».</li><li>Включите расписание. Утром найдите вчерашнюю задачу по названию, а потом попросите агента найти её из нового чата.</li></ol></div>
+<h4>Где может подвести</h4><p>Автор не назвал приложение и не показал результат. Без расписания или права менять названия рецепт не сработает. Агент прочитает всю переписку за день, на это уйдут токены.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">AI и грабли, 24 декабря, <code>2026-12-21_2026-12-27_ai_i_grabli.json</code>, id=619</div><h4>Подробно, с цифрами</h4><p>Промпт автора: «Слушай, сделай мне автоматизацию, которая каждую ночь в 4 утра будет проходиться по всем чатам во всех проектах, где за последние сутки была движуха, читать нашу с тобой переписку и давать чатам нормальные названия. А то мы часто начинаем с одного, а в итоге вообще про другое говорим. Хочу по названию сразу понимать, что мы там делали, и легко находить нужный чат. Если название и так норм – не трогай».</p><p>Автор называет эту автоматизацию одной из самых полезных и самых простых у себя. Другие варианты читатели предлагали в комментариях; в выпуск они не вошли.</p><h4>Ограничения</h4><p>Пробный запуск без переименования и утреннюю проверку предлагает редакция. Замеров, насколько быстрее стало искать чаты, в посте нет.</p></details>
+<div class="links"><a href="https://t.me/oestick/619" target="_blank" rel="noopener">Пост ↗</a></div></div></details></article>
+<article class="digest-row" id="card-10" data-card-id="1758034592/5323" data-section="posts"><details class="digest-item"><summary><div class="kind">Книжный куб · 26 декабря</div><h3>Uber разрешил main ломаться и завёл вторую метку для проверенного кода</h3><p class="row-sub">Правок стало втрое больше, и проверять все сочетания до слияния перестали успевать. Теперь main может сломаться, а коллеги берут код с последнего коммита, где всё собралось.</p></summary>
+<div class="digest-body"><h4>Проблема</h4><p>Агенты пишут код быстрее, чем CI успевает его проверить. PR часами стоят в очереди на слияние. Если пропускать их быстрее, в main попадут два изменения, которые по отдельности работают, а вместе нет.</p>
+<h4>Как это работает</h4><p>В истории коммитов две метки. main сдвигается при каждом слиянии. verified/main переезжает вперёд, только когда проверка прошла на собранном вместе коде. Если коммит D сломал сборку, вторая метка остаётся на A. После исправления она переходит сразу на G. Кто берёт код с verified/main, сломанную версию не получит, но и исправление увидит позже.</p>
+<div class="apply-panel"><h4>Как применить</h4><ol class="action-steps"><li>Заведите в тестовом репозитории ветку <code>verified/main</code>. Пусть CI сдвигает её на коммит main только после полной проверки.</li><li>Влейте в main коммит с ошибкой, затем исправление. Ветка должна остаться на месте, а после исправления перейти сразу к нему.</li><li>Измерьте, сколько проходит от отправки исправления до его появления в <code>verified/main</code>.</li></ol></div>
+<h4>Где может подвести</h4><p>Если PR немного и очередь справляется, вторая ветка только задержит исправления. Чинили сломанный main в Uber вручную: дежурный готовил исправление или откат. Настройки CI в посте нет.</p>
+<details class="more"><summary>Подробнее: цифры и полный разбор</summary><div class="byline">Книжный куб, 26 декабря, <code>2026-12-21_2026-12-27_book_cube.json</code>, id=5323</div><h4>Подробно, с цифрами</h4><p>Доклад инженеров Uber о монорепозитории с кодом на Go пересказал «Книжный куб». Видео мы не смотрели, числа и схема взяты из поста.</p><p>В январе на пике было около 90 слияний в час, и 95% PR проходили очередь примерно за 30 минут. В марте слияний стало 130, а ожидание выросло до 3–4 часов. В октябре — около 300 слияний и снова 30 минут.</p><p>Помогла и сама очередь. Uber оценивает, насколько пересекаются цели сборки у двух правок, и убирает слабые связи. Так из одной цепочки получается несколько параллельных. По данным за июль, вместо 160 изменений в час стало проходить около 250.</p><p>Автор поста замечает, чего не хватает в докладе: времени, через которое исправление доходит до verified/main. Такой цифры Uber не показал, поэтому мы предлагаем измерить её у себя.</p><h4>Ограничения</h4><p>Проверку на сломанном коммите предлагает редакция. В открытой статье Uber 2025 года об очереди SubmitQueue ветки verified/main ещё нет, так что эта часть держится на пересказе доклада.</p></details>
+<div class="links"><a href="https://t.me/book_cube/5323" target="_blank" rel="noopener">Пост ↗</a><a href="https://www.youtube.com/watch?v=hX140a5klW0" target="_blank" rel="noopener">Доклад Uber, видео ↗</a><a href="https://www.uber.com/us/en/blog/slashing-ci-costs-at-uber/" target="_blank" rel="noopener">Статья Uber об очереди ↗</a></div></div></details></article>
+
+</section>
+
+<section class="wrap" id="rest"><div class="shead"><h2>Остальное</h2></div><div class="box">
+<details class="more"><summary>На радаре</summary><ul class="radar"><li><strong>Сравнить двух агентов вслепую на своих багах.</strong> «Книжный куб» предлагает дать обоим одинаковые десять ошибок, скрыть имена и посчитать цену принятой правки. Это план автора: результатов собственного прогона пока нет. <a href="https://t.me/book_cube/5301" target="_blank" rel="noopener">пост ↗</a></li><li><strong>Два автоматических ревью сразу после кода.</strong> «Организованное программирование» описывает проверку в чистом контексте: отдельно на соответствие спеке, отдельно — <code>AGENTS.md</code>. Промпта и примера нет, пост заканчивается рекламой курса. <a href="https://t.me/orgprog/565" target="_blank" rel="noopener">пост ↗</a></li><li><strong>Права агентов как код.</strong> «LLM под капотом» описывает доступы и инструменты каждого агента конфигурацией, проверяет её политиками и умеет откатывать. Самой конфигурации в посте нет. <a href="https://t.me/llm_under_hood/1027" target="_blank" rel="noopener">пост ↗</a></li><li><strong>Больше токенов — не пропорционально больше результата.</strong> По данным Jellyfish, 10% самых активных пользователей тратят в 10 раз больше токенов, чем медианный разработчик, а PR сливают примерно вдвое больше. Причинной связи эти данные не доказывают. <a href="https://t.me/book_cube/5322" target="_blank" rel="noopener">пост ↗</a></li><li><strong>Coddy научился управлять рабочим столом.</strong> Агент смотрит на скриншоты и работает мышью и клавиатурой; по умолчанию функция выключена. Пригодится для программ без API, но на снимок могут попасть чужие окна. <a href="https://t.me/evilfreelancer/2014" target="_blank" rel="noopener">пост ↗</a></li></ul></details>
+<details class="more"><summary>Что отфильтровано</summary><ul class="radar"><li>Реклама, анонсы и эфиры: 16</li><li>Мнения и итоги без приёма: 13</li><li>Игры, звук и 3D: 10</li><li>Шутки и личное: 9</li><li>Исследования и модели без действия: 3</li></ul></details><details class="more"><summary>Как отбирали материалы</summary><p>За неделю в 17 каналах вышло 78 постов с текстом, ещё три канала молчали. Мы оценили все 78, 22 прочитали целиком, вместе с нужными разделами связанных страниц. Двенадцать кандидатов отдельно проверили на ошибки и пробелы: каждый содержал хотя бы одно применимое действие. Десять стали карточками, два остались в разделе «На радаре»: у одного нет результата, у другого — примера. От одного канала взяли не больше двух карточек. Сбор прошёл рано утром 27 декабря, поэтому постов этого дня в выпуске нет.</p><div class="meta"><div><b>собрано</b> 2026-12-27 02:14 UTC</div><div><b>период</b> 21 — 27 декабря 2026</div><div><b>постов / прочитано целиком / в карточках</b> 78 / 22 / 10</div><div><b>источник</b> экспорт 20 каналов Telegram; медиа без подписи не учитывались</div><div><b>молчали</b> Остриков пилит агентов, Этихлид, Заметки лида-раздолбая</div><div><b>недоступны</b> нет</div></div></details></div></section></main><footer>TELEGRAM AI / WEEKLY · 27 декабря 2026</footer>
+<div id="lb" role="dialog" aria-label="Увеличенное изображение" aria-modal="true" aria-hidden="true"><button class="close" aria-label="Закрыть изображение">×</button><img id="lbimg" alt="Увеличенное изображение источника"><div class="lbcap" id="lbcap"></div><a class="lbbtn" id="lbbtn" target="_blank" rel="noopener">Открыть первоисточник ↗</a></div>
+<script>
+(function(){
+  document.documentElement.classList.add("js");
+  var prog=document.getElementById('progress');
+  function onScroll(){var h=document.documentElement;prog.style.width=((h.scrollTop)/(h.scrollHeight-h.clientHeight)*100)+'%';}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+
+  var navlinks=[].slice.call(document.querySelectorAll('.nav-links a'));
+  var secs=navlinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id='#'+e.target.id;navlinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')===id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){if(s)spy.observe(s);});
+
+  // lightbox: data-full = картинка, data-href = твит
+  var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap'),lbbtn=document.getElementById('lbbtn');
+  document.querySelectorAll('.shot[data-full]').forEach(function(s){
+    s.addEventListener('click',function(){
+      lbimg.src=s.getAttribute('data-full');lbimg.style.setProperty('max-width','min(94vw,'+(+s.getAttribute('data-w')/2)+'px)','important');
+      lbcap.textContent=s.getAttribute('data-cap')||'';
+      var href=s.getAttribute('data-href');
+      if(href){lbbtn.href=href;lbbtn.style.display='inline-flex';}else{lbbtn.style.display='none';}
+      lb.classList.add('on');
+    });
+  });
+  function close(){lb.classList.remove('on');lbimg.src='';}
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('close'))close();});
+  lbbtn.addEventListener('click',function(e){e.stopPropagation();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+<script>
+(()=>{
+const search=document.querySelector('#search'),only=document.querySelector('#only-new'),cards=[...document.querySelectorAll('[data-card-id]')];
+function filter(){const q=search.value.toLocaleLowerCase('ru').trim();let shown=0;cards.forEach(c=>{c.hidden=(only?.checked&&c.dataset.new!=='true')||(q&&!c.textContent.replaceAll('\u00a0',' ').toLocaleLowerCase('ru').includes(q));if(!c.hidden){shown++;c.classList.add('in')}});document.querySelectorAll('.topic').forEach(s=>s.hidden=![...s.querySelectorAll('[data-card-id]')].some(c=>!c.hidden));document.querySelector('#result').textContent=`Показано ${shown} из ${cards.length}`;document.querySelector('#empty').hidden=shown!==0;window.dispatchEvent(new Event('scroll'));}
+search.addEventListener('input',filter);only?.addEventListener('change',filter);
+const lb=document.querySelector('#lb');let previous;
+new MutationObserver(()=>{const open=lb.classList.contains('on');lb.setAttribute('aria-hidden',String(!open));if(open){previous=document.activeElement;document.body.style.overflow='hidden';lb.querySelector('.close').focus()}else{document.body.style.overflow='';if(previous)previous.focus()}}).observe(lb,{attributes:true,attributeFilter:['class']});
+lb.addEventListener('keydown',e=>{if(e.key==='Tab'){const focusable=[lb.querySelector('.close'),lb.querySelector('#lbbtn')];if(e.shiftKey&&document.activeElement===focusable[0]){e.preventDefault();focusable[1].focus()}else if(!e.shiftKey&&document.activeElement===focusable[1]){e.preventDefault();focusable[0].focus()}}});
+const openRow=()=>{const row=/^#card-/.test(location.hash)&&document.querySelector(location.hash),item=row&&row.querySelector('.digest-item');if(item){item.open=true;row.scrollIntoView()}};
+window.addEventListener('hashchange',openRow);document.querySelectorAll('.top-links a').forEach(a=>a.addEventListener('click',()=>setTimeout(openRow)));openRow();
+})();
+</script>
+</body></html>
